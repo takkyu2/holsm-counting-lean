@@ -1,0 +1,368 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Lieb–Schultz–Mattis Constraints Beyond Ground States and Low-Temperature Thermodynamics of Two-Dimensional Bose Metals",
+    "description": "We establish nonperturbative spectral-multiplicity constraints and low-temperature thermodynamic lower bounds for two-dimensional translation-invariant, finite-range lattice models with finite-dimensional unit cells, commuting integer on-site charges, and locally charge-conserving interactions on compatible finite quotients q : ℤ² ↠ G (including tilted tori), with cell area, charge unit, and ħ set to one, natural logarithms, and the maximum norm ‖·‖_∞ on ℝ². Write V = |G| and L = √V, and let ℓ(q) = min_{0 ≠ z ∈ ker q} ‖z‖_∞ be the shortest period; a shape bound D > 0 means ℓ(q) ≥ L / D (NoWrap), and Growing X D means L_i → ∞ with eventual shape bound D. A microscopic model (Spin.Model) fixes a finite nonempty on-site basis σ, a finite cluster S ⊂ ℤ² containing 0, a Hermitian local interaction h on ℓ²(σ^S) (incorporating any chemical potential), and finitely many commuting Hermitian on-site orbital charges n_a with positions ρ_a ∈ ℝ² satisfying e^{2π i n_a} = 1 and [h, ∑_{s ∈ S, a} n_{s,a}] = 0. On any torus X whose quotient q is injective on S, H = ∑_{x ∈ G} h_x and Q = ∑_{x ∈ G, a} n_{x,a} act on ℓ²(σ^G) with ground energy E₀ = min spec H and shifted Hamiltonian K = H - E₀. First, without any optical hypothesis, rank bound, energy-width bound below the cut, or adiabatic flux-gap assumption, we prove a rank-free Lieb–Schultz–Mattis momentum orbit law both for abstract fixed-charge tori (Holsm.torus_orbit, under FixedTorus on a nontrivial finite-dimensional sector) and for every exact integer charge sector of a microscopic model (Holsm.Spin.orbit, including empty sectors): for every D > 0 there exist C, L₀ > 0 such that whenever ℓ(q) ≥ L / D and L ≥ L₀, with g = C (log L) / L, every spectral cut b having no eigenvalue of H|_N in the open interval (b, b + g) satisfies OrbitLaw on (-∞, b] (and on (a, b] whenever (a, a + g) is also empty), namely m_b(k) = m_b(k + N p) for all characters k, p ∈ Ĝ, divisibility D_N = |N Ĝ| | d_b of the cumulative dimension d_b = ∑_k m_b(k), and uniform momentum multiplicity whenever gcd(N, V) = 1. We also establish the Smith normal form formula D_N = (s / gcd(s, |N|))(t / gcd(t, |N|)) for every finite quotient G ≃ ℤ_s × ℤ_t of ℤ² (Holsm.orbit_smith, Holsm.quotient_factors) and the spectral spacing and counting bound d_{b + h} ≥ min(D_N, d_b + ⌊h / g⌋) for every nonempty cut d_b > 0 and h ≥ 0 (Holsm.Spin.spacing, with L₀ > 1 so g > 0). Second, characterizing a two-dimensional Bose metal by linear imaginary-frequency optical response, we define the local Peierls polarization Y_v = -i ∑_{s ∈ S, a} v · (s + ρ_a) n_{s,a}, current A_v = [h, Y_v], contact term D_v = [Y_v†, A_v], and cutoff uniform Matsubara response F_{ν, R}(v) = Re ω(D_{0, v} - ν⁻¹ [A_{R, v}†, k(ad H_R / ν) A_{0, v}]) with kernel k(z) = z / (1 + z²) on the square window C_R = [-R, R]² ∩ ℤ², and prove unconditionally that the large-radius limit F_ν(v) = lim_{R → ∞} F_{ν, R}(v) (Invariant.optical) exists for every translation-invariant algebraic state ω on the plane, every ν > 0, and every unit vector ‖v‖_∞ = 1 (Holsm.Spin.state_response). Under two-sided infrared linear scaling 0 < liminf_{ν ↓ 0} F_ν(v) / ν ≤ limsup_{ν ↓ 0} F_ν(v) / ν < ∞ along both coordinate axes v ∈ {e₁, e₂} (predicate BM4; or, in the sector-level theorem Holsm.torus_shell, one positive lower slope along e₁ and upper bounds along both axes via opticalBM), for any sequence of tori with diverging shortest period ℓ(q_i) → ∞ (with no aspect-ratio restriction) and normalized reference vectors Ω_i of definite charge N_i and momentum k_i with vanishing spectral support width Ω_i ∈ ran 1_{[0, ε_i]}(K_i), ε_i → 0 converging locally on all finite observables to ω, there exists c_* > 0 such that for every E > 0, δ ∈ (0, 1/2), and d > 0, all sufficiently large tori have dimension at least V_i^d simultaneously at every momentum sector k inside the cone ‖u‖_∞ ≤ c_* E centered at k_i inside the fixed open energy shell ((1 - δ) E, (1 + δ) E) (Holsm.Spin.state_shell). Third, assuming BM4 solely on a single translation-invariant energy-density minimizer ω of Re ω(h) on the plane—without requiring any convergence or phase selection of finite-volume periodic ground states—we prove that for every D > 0 there exist a ∈ (0, 1) and c, B, u₀ > 0 such that for every torus with ℓ(q) ≥ L / D and every u ∈ (0, u₀] with L u ≥ B there exists an integer charge sector q (depending on the torus and u) with log dim(ran 1_{[a u V, u V]}(K) ∩ ker(Q - q)) ≥ c V u^{3/4} in the excitation-energy window [a u V, u V] above E₀ (Holsm.Spin.state_count), and setting u = r⁴ also admits one momentum character k in that same sector q with joint dimension at least exp(c V r³ - log V) (Holsm.Spin.state_window). Unconditionally (without any optical hypothesis), the unshifted finite-volume grand-canonical pressures P_X(T) = (T / V) log Tr e^{-H / T} (T > 0) and P_X(0) = -E₀ / V converge along every Growing X D sequence to a single common convex limit P(T) independent of D and the sequence (Holsm.Spin.equilibrium), for which the minimum of Re ω(h) over all translation-invariant algebraic states ω is attained and equals -P(0) (Holsm.Spin.variational_limit). Under BM4 on one minimizer, we obtain the limiting microcanonical entropy density lower bound liminf_{i → ∞} σ_{X_i}(u) ≥ c u^{3/4} (Holsm.Spin.state_entropy), the finite-volume pressure increment P_X(T) - P_X(0) ≥ c' T⁴ for L T⁴ ≥ B' (Holsm.Spin.state_finite_pressure), the thermodynamic pressure increment P(T) - P(0) ≥ c' T⁴ (Holsm.Spin.state_pressure), convexity of P on [0, ∞), one-sided entropy slope bounds P'_+(T) ≥ P'_-(T) ≥ c' T³, and the Gibbs entropy density lower bound liminf_{i → ∞} s_{X_i}(T) ≥ c' T³ (Holsm.Spin.state_equilibrium). All 16 comparison targets are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and were verified locally on x86_64 Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Lieb–Schultz–Mattis Constraints Beyond Ground States and Low-Temperature Thermodynamics of Two-Dimensional Bose Metals",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal development of rank-free momentum-resolved spectral counting on arbitrary two-dimensional tori, superpolynomial open-shell multiplicities, single-sector extensive logarithmic state counts, unconditional thermodynamic pressure existence with zero-temperature variational attainment, and quartic low-temperature pressure and cubic entropy lower bounds from a single translation-invariant energy-density minimizer. Key proof components include repeated finite-time averaging and two-edge energy telescoping without rank or adiabatic flux-gap hypotheses; Neumann compact-time approximants of the imaginary-frequency Peierls kernel with finite-speed operator propagation; longitudinal Ward identities with dipole-preserving barycentric stencils and half-disk analytic continuation; cold-vector screening and Bessel/Parseval overlap bounds for open energy shells; GNS realization and Cayley-step two-Kraus local stability of an arbitrary density minimizer; resolvent-saturated localized packet insertions and Buchholz-type descent packing in a single charge sector; and disjoint nearest-domain tiling for the common thermodynamic pressure together with Boltzmann supporting-line convexity. See docs/Proof.md for the complete mathematical roadmap."
+    },
+    {
+      "title": "Two soluble models of an antiferromagnetic chain",
+      "authors": [
+        "Elliott Lieb",
+        "Theodore Schultz",
+        "Daniel Mattis"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(61)90115-4",
+      "location": "Annals of Physics 16, 407–466 (1961)",
+      "note": "Foundational one-dimensional Lieb–Schultz–Mattis variational twist argument constraining gapped unique ground states at half-odd-integer spin. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Commensurability, Excitation Gap, and Topology in Quantum Many-Particle Systems on a Periodic Lattice",
+      "authors": [
+        "Masaki Oshikawa"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.84.1535",
+      "location": "Physical Review Letters 84, 1535–1538 (2000); cond-mat/9911137, Eq. (3)",
+      "note": "Flux-threading and large-gauge momentum-translation argument for higher-dimensional Lieb–Schultz–Mattis constraints under an adiabatic flux-gap assumption. Here all unitaries are constructed directly from the zero-flux Hamiltonian without assuming a gap along flux insertion; no theorem from this paper is assumed."
+    },
+    {
+      "title": "Lieb-Schultz-Mattis in higher dimensions",
+      "authors": [
+        "M. B. Hastings"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.69.104431",
+      "location": "Physical Review B 69, 104431 (2004); cond-mat/0305505, Eq. (1)",
+      "note": "Rigorous higher-dimensional Lieb–Schultz–Mattis gap bound O((log L) / L) for unique ground states via quasi-adiabatic continuation and Lieb–Robinson bounds. Here the momentum-orbit identity holds below arbitrary gapped cuts with no bound on the rank or energy bandwidth below the cut; no theorem from this paper is assumed."
+    },
+    {
+      "title": "Lieb-Robinson bounds, the spectral flow, and stability of the spectral gap for lattice fermion systems",
+      "authors": [
+        "Bruno Nachtergaele",
+        "Robert Sims",
+        "Amanda Young"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/1705.08553v3",
+      "location": "Contemporary Mathematics 717, 93–115 (2018); arXiv:1705.08553v3, Theorem 3.1(i)",
+      "note": "Background reference for finite-speed propagation bounds on lattice quantum systems. In this formalization, finite-speed commutator bounds are proved directly in Holsm/Cone.lean via a distance-weighted maximum and Grönwall's inequality; no theorem on fermion algebras is assumed."
+    },
+    {
+      "title": "Generalized boundary condition applied to Lieb-Schultz-Mattis-type ingappabilities and many-body Chern numbers",
+      "authors": [
+        "Yuan Yao",
+        "Masaki Oshikawa"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevX.10.031008",
+      "location": "Physical Review X 10, 031008 (2020); arXiv:1906.11662, Secs. II A–B",
+      "note": "Background discussion of tilted periodic boundary conditions and flux insertion for Lieb–Schultz–Mattis ingappability. Here arbitrary finite quotients of ℤ² are handled rigorously at zero flux via Smith normal form and finite-time filtering; no theorem from this paper is assumed."
+    },
+    {
+      "title": "Rational indices for quantum ground state sectors",
+      "authors": [
+        "Sven Bachmann",
+        "Alex Bols",
+        "Wojciech De Roeck",
+        "Martin Fraas"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1063/5.0021511",
+      "location": "Journal of Mathematical Physics 62, 011901 (2021); arXiv:2001.06458, Assumption 1 and Corollary 5.2",
+      "note": "Rigorous rational index for gapped ground-state sectors of fixed size-independent rank p and bandwidth Δ < γ / 2. Here the momentum-orbit law imposes no upper bound on the rank or energy width below the cut; no theorem from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/master-pinch-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25613878) from which Holsm/Cone.lean adapts the finite-speed propagation estimate (Pinch/Defs.lean, Pinch/Evolution.lean, Pinch/Range.lean) and Holsm/Barrier.lean adapts the half-disk harmonic barrier and weighted Schwarz change estimate (Pinch/Barrier.lean, Pinch/WeightedBarrier.lean). This repository is completely self-contained and has no Lake dependency on master-pinch-lean; all 16 comparison targets and the remaining 289 modules under Holsm/ are proved independently."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0 on an x86_64 Linux verification host.",
+        "prompting_notes": "The author specified the physical models, target theorems, non-circularity and axiom requirements, and verification protocol. OpenAI Codex implemented the Lean proofs, exact rational finite stress tests, and verification scripts; documentation and metadata were subsequently audited for standalone release."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All 16 comparison targets listed in comparator.json and their complete 292-module import closure (Solution.lean and 291 modules under Holsm/) are proved with zero sorry placeholders and no import of Challenge.lean. Challenge.lean is an independent specification sharing its public definition preamble verbatim with Holsm/Statement.lean and placing one private axiom spec_* of exact target type at each of the 16 theorem slots; no proof module imports Challenge.lean.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Holsm.torus_orbit",
+        "file": "Holsm/TorusOrbit.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.torus_shell",
+        "file": "Holsm/TorusShell.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.orbit_smith",
+        "file": "Holsm/Smith.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.quotient_factors",
+        "file": "Holsm/Factors.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.orbit",
+        "file": "Holsm/SpinOrbit.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.spacing",
+        "file": "Holsm/Spacing.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_response",
+        "file": "Holsm/PlaneKernel.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_shell",
+        "file": "Holsm/StateResults.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_count",
+        "file": "Holsm/StateResults.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_window",
+        "file": "Holsm/SpinWindow.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_entropy",
+        "file": "Holsm/SpinEntropy.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_finite_pressure",
+        "file": "Holsm/StateResults.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.equilibrium",
+        "file": "Holsm/SpinLimit.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.variational_limit",
+        "file": "Holsm/PressureMinimum.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_pressure",
+        "file": "Holsm/StateResults.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Holsm.Spin.state_equilibrium",
+        "file": "Holsm/SpinEntropy.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "All lattice and reciprocal norms on ℝ² = ℝ × ℝ use Mathlib's product norm, i.e., the maximum norm ‖(x, y)‖ = max(|x|, |y|); Euclidean nearest representatives with lexicographic tie-breaking are used only internally for cutting and tiling. Counts are complex dimensions of spectral subspaces (including degeneracy), never counts of distinct eigenvalues. Several Lean definitions are totalized outside their physical domain: (1) Ward.kubo, Spin.Model.test, and mult divide by r or r² (evaluating to 0 at r = 0 by Lean convention), whereas all hypotheses and theorems (uniformResponse, opticalBM, BM4, state_response) evaluate strictly at r > 0 (on 𝓝[>] 0 or for 0 < s); (2) Spin.Invariant.optical is defined via Filter.limUnder atTop, and Holsm.Spin.state_response proves unconditional convergence to this limit for every Invariant σ (with [Nonempty σ]), every s > 0, and every ‖v‖ = 1, preventing spurious junk values; (3) Spin.Torus.pressure is defined on all T : ℝ with an explicit T = 0 branch -E₀ / V, while every theorem quantifies T ≥ 0 or T ∈ (0, T₀]; (4) Spin.Torus.count and state_count/state_window apply Real.log (which equals 0 at 0), so the strictly positive lower bound 0 < c V u^{3/4} ≤ log(X.count ...) automatically forces X.count > 1, and the exponential form in state_window directly forces X.joint ≥ 1; (5) Holsm.torus_orbit requires [Nontrivial E] on the abstract sector FixedTorus, whereas Holsm.Spin.orbit and Holsm.Spin.spacing allow empty charge sectors (subsingleton spaces) and even empty σ; (6) Holsm.torus_orbit and Holsm.Spin.orbit state 0 < L₀ (allowing g = 0 if |G| = 1, where OrbitLaw is trivial), whereas Holsm.Spin.spacing states 1 < L₀ so g > 0; (7) Holsm.torus_shell assumes opticalBM (one positive infrared lower slope along axis = (1, 0) plus upper bounds along both axes), whereas the microscopic theorems state_shell through state_equilibrium assume two-axis BM4 on Invariant.optical (which implies opticalBM and also implies lim_{ν ↓ 0} F_ν(v) = 0); (8) Spin.Reference.base may be any real lower bound on the sector Hamiltonian (including the sector bottom or the global bottom); (9) Holsm.Spin.state_shell counts states in finite periodic tori (excluding the separate infinite-plane Haar multiplicity question) and allows the volume threshold to depend on E, δ, d, and the sequence; (10) scripts/finite.py provides independent exact rational convention tests outside the Lean proof. No claim is made regarding the existence of a concrete Hamiltonian realizing BM4, optimality of L u ≥ B, limiting filling of the selected charge sector q, pointwise real-frequency conductivity, positive-temperature DC transport, or pointwise specific-heat lower bounds."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on an x86_64 Linux host (Lean 4.36.0, Mathlib v4.36.0, Lean default kernel, con-ron v4.37.0-rc2, and PalomarSubmission static checks); independent peer review and Palomar Registry acceptance are outside this record."
+  },
+  "alignment": {
+    "targets": [
+      "Holsm.torus_orbit",
+      "Holsm.torus_shell",
+      "Holsm.orbit_smith",
+      "Holsm.quotient_factors",
+      "Holsm.Spin.orbit",
+      "Holsm.Spin.spacing",
+      "Holsm.Spin.state_response",
+      "Holsm.Spin.state_shell",
+      "Holsm.Spin.state_count",
+      "Holsm.Spin.state_window",
+      "Holsm.Spin.state_entropy",
+      "Holsm.Spin.state_finite_pressure",
+      "Holsm.Spin.equilibrium",
+      "Holsm.Spin.variational_limit",
+      "Holsm.Spin.state_pressure",
+      "Holsm.Spin.state_equilibrium"
+    ]
+  }
+}

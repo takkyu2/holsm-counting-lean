@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Holsm.torus_orbit",
+    "Holsm.torus_shell",
+    "Holsm.orbit_smith",
+    "Holsm.quotient_factors",
+    "Holsm.Spin.orbit",
+    "Holsm.Spin.spacing",
+    "Holsm.Spin.state_response",
+    "Holsm.Spin.state_shell",
+    "Holsm.Spin.state_count",
+    "Holsm.Spin.state_window",
+    "Holsm.Spin.state_entropy",
+    "Holsm.Spin.state_finite_pressure",
+    "Holsm.Spin.equilibrium",
+    "Holsm.Spin.variational_limit",
+    "Holsm.Spin.state_pressure",
+    "Holsm.Spin.state_equilibrium"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

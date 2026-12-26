@@ -1,0 +1,161 @@
+Local verification 2026-12-26T08:26:08Z workspace=/home/kou/work/lean/holsm-counting-lean/.lake/verify.mRZJN4RG
+JOBS=4 LEAN_NUM_THREADS=1 LEAN_IMPORT_WORKERS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+bubblewrap 0.12.0
+edbc45ca6d36a62a20856a62a2120ca62d736b00bf05327262d5c23acd18bf0a  /opt/palomar/bin/bwrap
+Fresh project build, dependency cache restored
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Palomar tool fingerprints
+verify_submission 5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e
+submission_contract 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+source_requirements 971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d
+con-ron v4.37.0-rc2 sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+checkout files=309 bytes=1310952 limit=524288000
+proof, configuration and script inputs=307 sha256=d9055a398ae30b5320fff5e99dc0302aa956d35b0ee8badb83a392307fbf4b9d
+official Lean source check {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 294}, maximum=985
+Challenge lines=985 bytes=42409
+Solution import closure=292 project modules, independent of Challenge
+matched statement texts=16 private specification slots=16
+proof source declarations with forbidden primitives or extra axioms=0
+formalization.yaml passes Palomar's mechanical metadata contract
+sources status=0 seconds=0.31 largest_child_maxrss_KiB=105640 sampled_tree_rss_KiB=384 sampled_simultaneous_lean=0 samples=1
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Challenge source dependencies 2 {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+dependencies status=0 seconds=0.51 largest_child_maxrss_KiB=90936 sampled_tree_rss_KiB=372 sampled_simultaneous_lean=0 samples=1
+charge and momentum: configurations=136704 orbits=8236 cuts=270 equalities=109812
+uniform contact, commutator, both signs and cell normalization: rational cases=162
+strict shell crossings=216 exact momentum decompositions=16281
+boundary threshold, insertions, entropy and pressure rescaling: exact cases=288
+finite status=0 seconds=1.00 largest_child_maxrss_KiB=20768 sampled_tree_rss_KiB=14228 sampled_simultaneous_lean=0 samples=2
+✔ [18829/18837] Built Holsm.SpinWindow (2.0s)
+✔ [18830/18837] Built Holsm.ConvexPressure (2.2s)
+✔ [18833/18837] Built Holsm.SpinEntropy (1.9s)
+✔ [18835/18837] Built Solution (1.7s)
+Build completed successfully (18837 jobs).
+build status=0 seconds=813.85 largest_child_maxrss_KiB=3060024 sampled_tree_rss_KiB=4074040 sampled_simultaneous_lean=1 samples=814
+517987bb61ff59b18e3a1f0c69ff0526b5583e2aca88f785b8ab56c15a48b548  /home/kou/work/lean/holsm-counting-lean/.lake/verify.mRZJN4RG/build.log
+axioms status=0 seconds=2.22 largest_child_maxrss_KiB=5155660 sampled_tree_rss_KiB=6000760 sampled_simultaneous_lean=1 samples=3
+'Holsm.Shortest.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Shortest.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.growing.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.ShortRange.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.choose_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.orbit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.lattice_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.orbit_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.OrbitLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.FixedTorus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.countAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Ward.kubo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Ward.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Ward.longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Ward.kernel_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Ward.kubo_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Ward.optical_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.opticalBM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.BulkNet.common_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.shell_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.canonical_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.electric_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Region.Ground.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.RegionBlock.Admissible.observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.stencil_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.BulkNet.Scales.bright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.extensive_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.extensive_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.sector_log_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.entropy_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.gibbs_entropy_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Tiled.exists_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.thermodynamic_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.bm4_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.BM4.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.BM4.optical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.LocalDynamics.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Ward.lehmann_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.lehmann_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.crystal_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Representation.metallic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Representation.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Reference.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.restricted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.localLimit.optical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.finite_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.uniform_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.uniform_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.uniform_pressure_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.uniform_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.orbit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.orbit_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.orbit_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.cyclic_of_tilt' depends on axioms: [propext, Quot.sound]
+'Holsm.tilted_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Invariant.recovers_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Unrolled.roll_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_optical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.optical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.pressure_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Growing.kubo_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Growing.same_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Torus.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Torus.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.fits_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.tiled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.next_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.count_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Averaged.Family.state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Invariant.upper_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Growing.least_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.Representation.minimum.ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.torus_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.torus_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.orbit_smith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.quotient_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_finite_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.variational_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holsm.Spin.state_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+#print axioms checked=95 standard whitelist only, sha256=ee85375ab2eba50774662543588359249f3ead3c7907e7fda0ae51590e6c7869
+VM-only external kernel configuration {'con-ron': ['/opt/palomar/bin/con-ron', '--jobs=2', '--verified']}
+Resolving dependencies
+Building Challenge
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Holsm.torus_orbit, Holsm.torus_shell, Holsm.orbit_smith, Holsm.quotient_factors, Holsm.Spin.orbit, Holsm.Spin.spacing, Holsm.Spin.state_response, Holsm.Spin.state_shell, Holsm.Spin.state_count, Holsm.Spin.state_window, Holsm.Spin.state_entropy, Holsm.Spin.state_finite_pressure, Holsm.Spin.equilibrium, Holsm.Spin.variational_limit, Holsm.Spin.state_pressure, Holsm.Spin.state_equilibrium, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18834 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Holsm.torus_orbit, Holsm.torus_shell, Holsm.orbit_smith, Holsm.quotient_factors, Holsm.Spin.orbit, Holsm.Spin.spacing, Holsm.Spin.state_response, Holsm.Spin.state_shell, Holsm.Spin.state_count, Holsm.Spin.state_window, Holsm.Spin.state_entropy, Holsm.Spin.state_finite_pressure, Holsm.Spin.equilibrium, Holsm.Spin.variational_limit, Holsm.Spin.state_pressure, Holsm.Spin.state_equilibrium, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 79455 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator status=0 seconds=267.05 largest_child_maxrss_KiB=1545676 sampled_tree_rss_KiB=8205328 sampled_simultaneous_lean=1 samples=267
+con-ron first_to_last_s=20.01 sampled_rss_KiB=537936 samples=21
+leanchecker first_to_last_s=176.13 sampled_rss_KiB=1282572 samples=177
+leanexport first_to_last_s=39.03 sampled_rss_KiB=8089336 samples=35
+Local verification passed 2026-12-26T08:44:11Z total_seconds=1083
